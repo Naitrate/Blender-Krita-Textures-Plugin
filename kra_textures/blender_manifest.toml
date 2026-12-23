@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "kra_textures"
+name = "Krita Textures (.kra)"
+tagline = "Krita documents as textures, per-layer, auto-reloading on save"
+version = "1.1.0"
+type = "add-on"
+
+maintainer = "Naitrate"
+license = ["SPDX:GPL-3.0-or-later"]
+
+blender_version_min = "4.2.0"
+
+tags = ["Import-Export", "Material", "Paint"]
